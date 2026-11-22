@@ -249,17 +249,13 @@ main:focus { outline: none; }
 }
 .btn:hover { text-decoration: underline; text-decoration-thickness: 0.1em; }
 
-.soon {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 28px;
-  padding: 6px 18px 6px 8px;
-  border-radius: 999px;
-  background: var(--surface);
-  font-weight: 600;
 }
-.soon img { width: 34px; height: 34px; }
+
 .soon-note { margin-top: 10px; color: var(--muted); font-size: var(--step--1); }
 
 /* ---------- hero ---------- */

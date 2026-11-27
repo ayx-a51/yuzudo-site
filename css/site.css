@@ -441,6 +441,11 @@ main:focus { outline: none; }
 /* screenshots */
 .shots-section { padding-block: 0 var(--section); }
 .shots-section h2 { font-size: var(--step-3); }
+
+/* ---------- download, again at the bottom ---------- */
+.download { padding-block: 0 var(--section); text-align: center; }
+.download h2 { font-size: var(--step-3); }
+.download .stores { justify-content: center; }
 .shots {
   display: grid;
   grid-auto-flow: column;

@@ -20,7 +20,7 @@ The website of **yuzudo**, the fruity focus timer for iPhone and Android. Plain 
 | `og.png` | Social preview image (1200 × 630), made from the Play feature graphic |
 | `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml` | Hosting and crawler files |
 
-Each page is a folder with an `index.html`, so URLs stay clean. Links are root-relative (`/support/`), so preview the site from its root, e.g. `python3 -m http.server` in this folder.
+Each page is a folder with an `index.html`, so URLs stay clean. The two home pages also carry Safari's Smart App Banner (`apple-itunes-app`) and structured data for search engines in a `<script type="application/ld+json">` block: data, not JavaScript, so the site still runs no scripts. Links are root-relative (`/support/`), so preview the site from its root, e.g. `python3 -m http.server` in this folder.
 
 ## Brand rules kept here
 

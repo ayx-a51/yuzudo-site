@@ -249,14 +249,27 @@ main:focus { outline: none; }
 }
 .btn:hover { text-decoration: underline; text-decoration-thickness: 0.1em; }
 
+/* Apple's and Google's official badges, unmodified: the black App Store badge first, both
+   the same height (40 to 56 px), with a quarter of that height as clear space. Each page has
+   the badges in its own language. They shrink to stay side by side on a phone: the wider pair,
+   the German one, is 3 (App Store) + 3.365 (Google Play) = 6.37 times as wide as tall. */
 .stores {
+  container-type: inline-size;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 14px;
   margin-top: 28px;
 }
+.badge {
+  --bh: clamp(40px, calc((100cqi - 14px) / 6.37), 56px);
+  display: block;
+  border-radius: calc(var(--bh) * 0.18);
+}
+.badge img { width: auto; height: 56px; }
+@supports (width: 1cqi) { .badge img { height: var(--bh); } }
+.badge:focus-visible { border-radius: calc(var(--bh) * 0.18); }
 
-.soon-note { margin-top: 10px; color: var(--muted); font-size: var(--step--1); }
+.soon-note { margin-top: 14px; color: var(--muted); font-size: var(--step--1); }
 
 /* ---------- hero ---------- */
 .hero { padding-block: clamp(20px, 5vw, 64px) clamp(8px, 2vw, 24px); }

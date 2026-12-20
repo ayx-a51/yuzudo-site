@@ -16,6 +16,7 @@ The website of **yuzudo**, the fruity focus timer for iPhone and Android. Plain 
 | `img/brand/` | Wordmarks: `-a` for light grounds, `-b` for dark grounds |
 | `img/fruits/`, `img/art/` | Fruit and stats art (SVG; grid fruits as WebP) |
 | `img/screens/` | App screenshots (WebP, 600 px wide) |
+| `img/badge-*` | Apple's and Google's official store badges, English and German (`-de`), used unmodified |
 | `favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `site.webmanifest` | Icons, made from the app icon |
 | `og.png` | Social preview image (1200 × 630), made from the Play feature graphic |
 | `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml` | Hosting and crawler files |
@@ -33,3 +34,4 @@ Each page is a folder with an `index.html`, so URLs stay clean. The two home pag
 
 - Fonts: [Sniglet](fonts/sniglet/OFL.txt) and [Fredoka](fonts/fredoka/OFL.txt), both under the SIL Open Font License 1.1.
 - Brand art (wordmarks, app icon, fruit and stats art, screenshots): © yuzudo, all rights reserved.
+- Store badges: trademarks of Apple Inc. and Google LLC, used under their badge guidelines.
